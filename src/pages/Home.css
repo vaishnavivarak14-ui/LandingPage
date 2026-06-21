@@ -1,0 +1,46 @@
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 6%;
+  background: radial-gradient(circle at 85% 30%, #3d2314 0%, #170b05 60%, #070302 100%);
+  color: white;
+  flex-wrap: wrap;
+}
+
+.content-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.content-left h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.content-left p {
+  font-size: 18px;
+  color: #d0d0d0;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn-order {
+  padding: 12px 30px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.content-right {
+  flex: 1;
+  text-align: center;
+}
+
+.coffee-image {
+  width: 380px;
+  max-width: 100%;
+}
